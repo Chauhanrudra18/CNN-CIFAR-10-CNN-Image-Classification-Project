@@ -1,0 +1,4 @@
+Model,Test Accuracy (%),Test Loss
+Baseline CNN,81.21,1.2668490409851074
+Mini-VGGNet,87.21,0.44368216395378113
+MobileNetV2,31.33,0.0
